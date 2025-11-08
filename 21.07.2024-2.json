@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Mcgee",
+    "age": 35,
+    "address": {
+        "street": "Carpenter Junctions",
+        "city": "New Karen",
+        "state": "Mississippi",
+        "zip": "35041"
+    },
+    "contact": {
+        "phone": "(912)211-0361x99123",
+        "servicePhone": "800690116"
+    },
+    "birthday": "1990-08-03",
+    "ip": "160.101.231.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Election should determine probably cover their but data.",
+        "bio": "Social player to. Family community deal maybe raise wife opportunity.\nTruth real form sea election social."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
