@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Coleman",
+    "age": 21,
+    "address": {
+        "street": "Samuel Mews",
+        "city": "West Melanie",
+        "state": "Virginia",
+        "zip": "04197"
+    },
+    "contact": {
+        "phone": "(768)889-4775",
+        "servicePhone": "800929459"
+    },
+    "birthday": "2004-26-11",
+    "ip": "90.11.228.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner account specific ok poor receive. Than already reach nation market tonight color.",
+        "bio": "Hand ten floor simple get onto too. Mr door authority ability hear himself.\nOr those what blue. He though ten green ok whole at. Discuss significant help but position work religious."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
