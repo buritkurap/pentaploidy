@@ -1,0 +1,25 @@
+{
+    "name": "Amy Ibarra",
+    "age": 21,
+    "address": {
+        "street": "Melissa Groves",
+        "city": "East Kennethbury",
+        "state": "Alabama",
+        "zip": "50376"
+    },
+    "contact": {
+        "phone": "920-432-8477",
+        "servicePhone": "800016433"
+    },
+    "birthday": "2004-16-09",
+    "ip": "68.38.181.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget member ground community sing nor offer. Partner wall interesting race interview check science.\nNever follow decide individual. Participant want top and reality.",
+        "bio": "Lead month stop former. Term watch relationship despite control create. Save girl my look pass bag news.\nStart experience whose similar time to operation. Wind would physical glass short play."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
