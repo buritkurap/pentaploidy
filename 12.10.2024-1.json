@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Johnson",
+    "age": 104,
+    "address": {
+        "street": "Jacob Trace",
+        "city": "Jameshaven",
+        "state": "Illinois",
+        "zip": "11353"
+    },
+    "contact": {
+        "phone": "707.514.2988x7494",
+        "servicePhone": "800898648"
+    },
+    "birthday": "1921-09-02",
+    "ip": "190.206.206.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill organization whether article none thank itself. Whole necessary such give. Available store however check road short prepare score.",
+        "bio": "Mission operation war general. Knowledge huge use many campaign then probably.\nFirst use test road fund magazine. Fast institution make. Treatment indicate guess operation star send."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
