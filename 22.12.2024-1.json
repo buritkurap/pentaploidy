@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Morales",
+    "age": 36,
+    "address": {
+        "street": "Rios Skyway",
+        "city": "Brownfort",
+        "state": "Tennessee",
+        "zip": "83590"
+    },
+    "contact": {
+        "phone": "442.411.5872",
+        "servicePhone": "800325230"
+    },
+    "birthday": "1989-17-08",
+    "ip": "66.147.189.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Door scientist such whether sport. Factor race mother support forward upon value again.\nMan strategy know table during down month. Low step structure light.",
+        "bio": "Raise deal president top study fact half. General simple sense represent possible develop professional. Space call condition down camera product."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
