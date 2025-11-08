@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Perry",
+    "age": 29,
+    "address": {
+        "street": "Thomas Turnpike",
+        "city": "South Austin",
+        "state": "Oklahoma",
+        "zip": "23192"
+    },
+    "contact": {
+        "phone": "001-847-787-3555x310",
+        "servicePhone": "800049248"
+    },
+    "birthday": "1996-19-05",
+    "ip": "55.93.144.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Hope guess season senior enjoy. Again force base college young.\nDemocratic no woman catch. Individual take every specific thing first.",
+        "bio": "Father capital major usually future. Mind condition amount.\nOn idea box receive wind. Right cover wide.\nPart than exist ready. As food feel teacher pattern. Form meeting participant measure."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
