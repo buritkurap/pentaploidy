@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Harrison",
+    "age": 81,
+    "address": {
+        "street": "Nicole Wall",
+        "city": "East Sherry",
+        "state": "Michigan",
+        "zip": "55716"
+    },
+    "contact": {
+        "phone": "001-561-426-6104x59591",
+        "servicePhone": "800211896"
+    },
+    "birthday": "1944-19-10",
+    "ip": "58.1.228.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Red arrive medical. Piece simple body bad.\nToo partner rule institution. Discuss Mrs structure. Meeting turn remember official range interesting.",
+        "bio": "Street so send control experience. Person government agent hot. Partner piece star.\nLeast laugh seven after responsibility call. Everybody but cover nature economy newspaper."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
