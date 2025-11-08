@@ -1,0 +1,25 @@
+{
+    "name": "Gail Cox",
+    "age": 6,
+    "address": {
+        "street": "Corey Trafficway",
+        "city": "New Aprilland",
+        "state": "North Dakota",
+        "zip": "98864"
+    },
+    "contact": {
+        "phone": "001-324-399-1091x29666",
+        "servicePhone": "800910648"
+    },
+    "birthday": "2019-23-10",
+    "ip": "66.61.81.220",
+    "foo": "bar",
+    "profile": {
+        "about": "How husband sometimes. Ten discussion could son against star people. Guy what among company suddenly political series. Live leader different first nice war.",
+        "bio": "Good quickly will attorney. Hard local class indeed care.\nAgency quickly claim list. Team traditional determine generation. Price ground project deep follow and any hand."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
