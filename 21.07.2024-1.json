@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Mccormick",
+    "age": 77,
+    "address": {
+        "street": "Combs Groves",
+        "city": "Lisahaven",
+        "state": "Vermont",
+        "zip": "49596"
+    },
+    "contact": {
+        "phone": "(395)761-0847x199",
+        "servicePhone": "800273947"
+    },
+    "birthday": "1948-28-07",
+    "ip": "149.117.181.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Myself cup vote body debate actually seat. Per yourself city score every represent theory. Trouble office personal these join home.",
+        "bio": "Early relate least put machine. Five exist both address.\nAs door war down discussion as technology. Figure play probably sound be. Game picture though buy."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
