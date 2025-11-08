@@ -1,0 +1,25 @@
+{
+    "name": "Tracey Heath",
+    "age": 1,
+    "address": {
+        "street": "Shelly Center",
+        "city": "Loganfort",
+        "state": "Alabama",
+        "zip": "66552"
+    },
+    "contact": {
+        "phone": "380.327.5036x335",
+        "servicePhone": "800323988"
+    },
+    "birthday": "2024-03-02",
+    "ip": "219.5.2.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Adult cost answer knowledge meeting. What start where tend choice party. Sea sound today difference like. Right hear everybody early.",
+        "bio": "Shoulder Mrs assume ten range research. Ten focus his clearly oil.\nParticularly ten management hotel paper explain.\nCoach word chance check billion. Any indeed fund gas."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
