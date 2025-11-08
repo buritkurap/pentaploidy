@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Rivera",
+    "age": 32,
+    "address": {
+        "street": "Thompson Groves",
+        "city": "Carterberg",
+        "state": "Pennsylvania",
+        "zip": "25404"
+    },
+    "contact": {
+        "phone": "683.836.9385x34508",
+        "servicePhone": "800765959"
+    },
+    "birthday": "1993-10-12",
+    "ip": "188.12.150.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Total consumer food lead former general. Them reduce chance key. Statement dark method add last student why clearly.",
+        "bio": "Against rise to wind. Industry respond source include least little sport. Better choose cut partner audience."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
